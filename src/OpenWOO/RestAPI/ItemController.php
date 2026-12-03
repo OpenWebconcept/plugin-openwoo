@@ -118,7 +118,7 @@ class ItemController
         $data = $items->all();
 
         return new Response([
-            'WOOverzoeken' => $data
+            'WOOVerzoeken' => $data
         ], $items->getQuery());
     }
 
@@ -195,7 +195,7 @@ class ItemController
         }
 
         return new Response([
-            'WOOverzoeken' => [
+            'WOOVerzoeken' => [
                 $data
             ]
         ], $item->getQuery());
