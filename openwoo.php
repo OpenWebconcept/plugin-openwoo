@@ -7,6 +7,7 @@ declare(strict_types=1);
  * Plugin URI:        https://www.yard.nl/
  * Description:       Voegt de OpenWOO functionaliteit toe aan de website.
  * Version:           4.3.2
+ * Requires Plugins:  cmb2
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
  * License:           EUPL-1.2

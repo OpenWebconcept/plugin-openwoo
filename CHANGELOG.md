@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Version 5.0.0
+
+- Breaking: drop the `cmb2/cmb2` Composer requirement; sites must require CMB2 themselves
+- Chore: declare CMB2 in the `Requires Plugins` plugin header
+
 ## Version 4.3.2
 
 - Fix: don't propagate query params
