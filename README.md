@@ -15,8 +15,10 @@ OpenWOO is an interface to the REST API for querying WOO items.
 
 In order to use this plug-in there are two required plug-ins or packages:
 
-* CMB2
+* [CMB2](https://wordpress.org/plugins/cmb2/), installed and activated as a plugin
 * [ExtendedCPTs](https://github.com/johnbillion/extended-cpts)
+
+Since version 5.0.0 Composer no longer installs CMB2 with this plugin, so the site has to require it itself.
 
 ## Installation
 
