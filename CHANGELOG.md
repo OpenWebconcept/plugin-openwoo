@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Version 4.3.3
+
+- Fix: resolve PHP 8.4 deprecations
+
 ## Version 4.3.2
 
 - Fix: don't propagate query params
